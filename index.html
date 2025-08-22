@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculadora de Juros Compostos</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+    <div class="container">
+        <h1>Calculadora de Juros Compostos</h1>
+        <div class="calculator-card">
+            <div class="input-group">
+                <label for="capital-inicial">Capital Inicial (R$):</label>
+                <input type="number" id="capital-inicial" value="1000">
+            </div>
+            <div class="input-group">
+                <label for="aporte-mensal">Aporte Mensal (R$):</label>
+                <input type="number" id="aporte-mensal" value="100">
+            </div>
+            <div class="input-group">
+                <label for="taxa-juros">Taxa de Juros Anual (%):</label>
+                <input type="number" id="taxa-juros" value="12">
+            </div>
+            <div class="input-group">
+                <label for="periodo-anos">Período (Anos):</label>
+                <input type="number" id="periodo-anos" value="5">
+            </div>
+            <button id="calcular-btn">Calcular</button>
+        </div>
+
+        <div class="results">
+            <h2>Resultados:</h2>
+            <p>Valor Final Estimado: <strong id="valor-final">R$ 0,00</strong></p>
+            <p>Valor Total Investido: <strong id="valor-investido">R$ 0,00</strong></p>
+            <p>Total de Juros/Rendimento: <strong id="valor-rendimento">R$ 0,00</strong></p>
+            <div class="chart-container">
+                <canvas id="evolucao-chart"></canvas>
+            </div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
